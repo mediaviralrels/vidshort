@@ -64,3 +64,6 @@ Jika memakai custom domain, buat file bernama CNAME di root repository dan isi s
 
 PENGINGAT KEPATUHAN IKLAN
 Jangan meminta pengunjung mengklik iklan, jangan membuat klik palsu, dan jangan memaksa redirect atau membuka banyak tab. Gunakan iklan sesuai kebijakan Monetag dan pantau kualitas traffic serta pengalaman pengunjung.
+
+CATATAN FORMAT VIDEO
+File MOV juga dimasukkan. Dukungan MOV bergantung pada codec/browser; jika tidak dapat diputar, ubah ke MP4 H.264/AAC atau ganti URL dengan versi MP4.
