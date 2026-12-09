@@ -1,214 +1,863 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-
-<script>(function(s){s.dataset.zone='11962701',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
-    
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
 
-<title>IndoV1ral</title>
+<title>MY COLECTION</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root{
---bg:#ffffff;
---text:#0f172a;
---muted:#64748b;
---line:#e2e8f0;
---btn:#111827;
---btnText:#ffffff;
---btnHover:#000000;
+:root {
+  --bg: #000000;
+  --surface: #141414;
+  --surface2: #1e1e1e;
+  --pink: #ff1493;
+  --pink-light: #ff69b4;
+  --white: #ffffff;
+  --muted: #999999;
+  --radius: 16px;
 }
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-html{
--webkit-text-size-adjust:100%;
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  min-height: 100vh;
 }
 
-html,body{
-height:100%;
+button, input {
+  font: inherit;
 }
 
-body{
-font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu;
-background:var(--bg);
-color:var(--text);
-overflow-x:hidden;
+button {
+  cursor: pointer;
 }
 
-.appbar{
-position:sticky;
-top:0;
-z-index:20;
-background:#fff;
-border-bottom:1px solid var(--line);
+/* HEADER */
+
+header {
+  width: 100%;
+  padding: 17px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #222;
+  background: #050505;
 }
 
-.bar-inner{
-max-width:1200px;
-margin:auto;
-display:flex;
-align-items:center;
-padding:10px 16px;
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #000;
+  -webkit-text-stroke: 1.2px var(--pink);
+  text-shadow: 0 0 12px rgba(255, 20, 147, .25);
 }
 
-.brand{
-display:flex;
-align-items:center;
-gap:8px;
-font-weight:700;
+.telegram {
+  text-decoration: none;
+  color: white;
+  background: var(--pink);
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
 }
 
-.logo{
-width:28px;
-height:28px;
-display:grid;
-place-items:center;
-background:#111827;
-color:#fff;
-border-radius:6px;
+/* CONTAINER */
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 14px 35px;
 }
 
-.spacer{
-flex:1;
+/* HERO */
+
+.hero {
+  text-align: center;
+  padding: 48px 0 34px;
 }
 
-.btn{
-border:0;
-padding:10px 14px;
-border-radius:12px;
-background:#111827;
-color:#fff;
-font-weight:600;
-cursor:pointer;
+.hero h1 {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1px;
 }
 
-.banner{
-max-width:1200px;
-margin:10px auto;
-padding:8px 16px;
-color:#64748b;
+.hero h1 span {
+  color: var(--pink);
 }
 
-.wrap{
-max-width:1200px;
-margin:auto;
-padding:16px;
+.hero p {
+  margin-top: 9px;
+  font-size: 13px;
+  color: var(--muted);
 }
 
-.player-shell{
-display:grid;
-place-items:center;
+/* SEARCH */
+
+.search-box {
+  margin: 8px 0 20px;
 }
 
-.phone{
-width:clamp(240px,92vw,420px);
-aspect-ratio:9/16;
-border-radius:22px;
-overflow:hidden;
-background:#000;
+.search-box input {
+  width: 100%;
+  padding: 19px 16px;
+  border: 1px solid #333;
+  border-radius: 17px;
+  background: var(--surface);
+  color: white;
+  outline: none;
+  font-size: 14px;
 }
 
-.phone video{
-width:100%;
-height:100%;
-object-fit:cover;
+.search-box input:focus {
+  border-color: var(--pink);
 }
 
-.meta{
-margin-top:20px;
-text-align:center;
-color:#64748b;
-font-size:13px;
+/* SPONSOR */
+
+.sponsor {
+  background: var(--surface);
+  border: 1px solid #292929;
+  border-radius: var(--radius);
+  padding: 27px 15px;
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.sponsor p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.sponsor button {
+  width: 100%;
+  border: 0;
+  border-radius: 13px;
+  background: var(--pink);
+  color: white;
+  padding: 19px 12px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* VIDEO GRID */
+
+.section-title {
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  border-left: 5px solid var(--pink);
+  padding-left: 12px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.video-card {
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid #242424;
+  border-radius: 19px;
+  cursor: pointer;
+  transition: transform .2s;
+}
+
+.video-card:active {
+  transform: scale(.97);
+}
+
+.thumbnail {
+  width: 100%;
+  aspect-ratio: 9 / 12;
+  background:
+    radial-gradient(circle at center, rgba(255,20,147,.20), transparent 55%),
+    linear-gradient(145deg, #242424, #080808);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.play-icon {
+  color: white;
+  background: var(--pink);
+  width: 53px;
+  height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding-left: 3px;
+  font-size: 19px;
+  box-shadow: 0 0 35px rgba(255,20,147,.35);
+}
+
+.video-info {
+  padding: 17px 12px;
+}
+
+.video-info h3 {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.5;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.video-info span {
+  display: block;
+  color: var(--pink-light);
+  font-size: 11px;
+  margin-top: 9px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+/* PLAYER */
+
+#playerPage {
+  display: none;
+}
+
+.player-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.back-button {
+  background: var(--surface2);
+  border: 1px solid #333;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.player-title {
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.player-wrap {
+  width: 100%;
+  background: #080808;
+  border: 1px solid #292929;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.player-wrap video {
+  width: 100%;
+  max-height: 75vh;
+  display: block;
+  background: black;
+}
+
+.player-note {
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid #222;
+  margin-top: 35px;
+  padding: 22px 10px;
+  text-align: center;
+  color: #777;
+  font-size: 11px;
+}
+
+@media (min-width: 700px) {
+  .container {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .video-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<header class="appbar">
-<div class="bar-inner">
+<header>
+  <div class="logo">MY COLECTION</div>
 
-<div class="brand">
-<span class="logo">V</span>
-<span>vldey<span style="color:#3b82f6">.co</span></span>
-</div>
-
-<div class="spacer"></div>
-
-<button class="btn">Upload</button>
-
-</div>
+  <a class="telegram"
+     href="https://t.me/AsupanVideyXyz"
+     target="_blank"
+     rel="noopener">
+    TELEGRAM
+  </a>
 </header>
 
-<div class="banner">
-Advertise
-</div>
+<main class="container">
 
-<main class="wrap">
-<section class="player-shell">
+  <!-- HALAMAN UTAMA -->
 
-<div class="phone">
+  <section id="galleryPage">
 
-<video id="video" playsinline controls>
-<source src="https://cdn2.videy.co/DeDYR0201.mp4" type="video/mp4">
+    <div class="hero">
+      <h1>VIDEO <span>TERBARU</span></h1>
+      <p>Koleksi video pilihan terbaru</p>
+    </div>
 
-</video>
+    <div class="search-box">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Cari video..."
+        autocomplete="off">
+    </div>
 
-</div>
+    <div class="sponsor">
+      <p>DUKUNG WEBSITE INI</p>
 
-<div class="meta">
-0:00 / 3:57 • Putar untuk memulai
-</div>
+      <button type="button" id="sponsorButton">
+        KUNJUNGI SPONSOR
+      </button>
+    </div>
 
-</section>
+    <h2 class="section-title">DAFTAR VIDEO</h2>
+
+    <div class="video-grid" id="videoGrid"></div>
+
+  </section>
+
+  <!-- HALAMAN PEMUTAR -->
+
+  <section id="playerPage">
+
+    <div class="player-top">
+      <button class="back-button" id="backButton">
+        ← KEMBALI
+      </button>
+    </div>
+
+    <h2 class="player-title" id="playerTitle">
+      MEMUAT VIDEO...
+    </h2>
+
+    <div class="player-wrap">
+      <video
+        id="videoPlayer"
+        controls
+        playsinline
+        preload="metadata">
+      </video>
+    </div>
+
+    <p class="player-note">
+      Gunakan tombol Play pada pemutar untuk menonton video.
+    </p>
+
+  </section>
+
 </main>
 
-<script>
-const v = document.getElementById('video');
-const meta = document.querySelector('.meta');
+<footer>
+  © 2026 MY COLECTION. ALL RIGHTS RESERVED.
+</footer>
 
-function fmt(t){
-  const m = Math.floor(t/60);
-  const s = Math.floor(t%60).toString().padStart(2,'0');
-  return `${m}:${s}`;
+
+<script>
+
+/* ======================================
+   DIRECT LINK
+====================================== */
+
+// Link pengunjung Indonesia
+const LINK_ID = "https://uplcm.com/4/12070556";
+
+// Link pengunjung luar Indonesia
+// Ganti jika memiliki Direct Link internasional berbeda.
+const LINK_ALL = "https://uplcm.com/4/12070556";
+
+
+/* ======================================
+   POPUNDER MONETAG
+====================================== */
+
+const POPUNDER_ZONE = "12388465";
+const POPUNDER_SCRIPT = "https://llvpn.com/tag.min.js";
+
+let popunderLoaded = false;
+
+
+/* ======================================
+   DATA VIDEO
+====================================== */
+
+const videos = [
+  {
+    id: 1,
+    title: "VIDEO TERBARU 1",
+    thumb: "",
+    src: "VIDEO_URL_1"
+  },
+  {
+    id: 2,
+    title: "VIDEO TERBARU 2",
+    thumb: "",
+    src: "VIDEO_URL_2"
+  },
+  {
+    id: 3,
+    title: "VIDEO TERBARU 3",
+    thumb: "",
+    src: "VIDEO_URL_3"
+  },
+  {
+    id: 4,
+    title: "VIDEO TERBARU 4",
+    thumb: "",
+    src: "VIDEO_URL_4"
+  },
+  {
+    id: 5,
+    title: "VIDEO TERBARU 5",
+    thumb: "",
+    src: "VIDEO_URL_5"
+  },
+  {
+    id: 6,
+    title: "VIDEO TERBARU 6",
+    thumb: "",
+    src: "VIDEO_URL_6"
+  },
+  {
+    id: 7,
+    title: "VIDEO TERBARU 7",
+    thumb: "",
+    src: "VIDEO_URL_7"
+  },
+  {
+    id: 8,
+    title: "VIDEO TERBARU 8",
+    thumb: "",
+    src: "VIDEO_URL_8"
+  },
+  {
+    id: 9,
+    title: "VIDEO TERBARU 9",
+    thumb: "",
+    src: "VIDEO_URL_9"
+  },
+  {
+    id: 10,
+    title: "VIDEO TERBARU 10",
+    thumb: "",
+    src: "VIDEO_URL_10"
+  }
+];
+
+
+/* ======================================
+   DETEKSI NEGARA
+====================================== */
+
+let visitorCountry = "UNKNOWN";
+
+const countryReady = fetch(
+  "https://get.geojs.io/v1/ip/country.json"
+)
+.then(response => {
+  if (!response.ok) {
+    throw new Error("Country lookup failed");
+  }
+
+  return response.json();
+})
+.then(data => {
+  visitorCountry = String(
+    data.country || ""
+  ).toUpperCase();
+
+  return visitorCountry;
+})
+.catch(() => {
+  visitorCountry = "UNKNOWN";
+  return visitorCountry;
+});
+
+
+/* ======================================
+   PILIH DIRECT LINK
+====================================== */
+
+async function getDirectLink() {
+  const country = await countryReady;
+
+  if (country === "ID") {
+    return LINK_ID;
+  }
+
+  return LINK_ALL;
 }
 
-v.addEventListener('loadedmetadata', ()=>{
-  meta.textContent = `0:00 / ${fmt(v.duration)}`;
-});
 
-v.addEventListener('timeupdate', ()=>{
-  meta.textContent = `${fmt(v.currentTime)} / ${fmt(v.duration)}`;
-});
-</script>
+/* ======================================
+   BUKA DIRECT LINK
+====================================== */
 
-<script>
-var LINK_ID  = "https://uplcm.com/4/11962718";
-var LINK_ALL = "https://uplcm.com/4/11962718";
-var DELAY = 15000;
+function openDirectLink() {
+  const newTab = window.open(
+    "about:blank",
+    "_blank"
+  );
 
-function geoip(g){
-  setTimeout(function(){
-    if(g && g.country === "ID"){
-      window.top.location.href = LINK_ID;
-    }else{
-      window.top.location.href = LINK_ALL;
+  if (!newTab) return;
+
+  getDirectLink().then(url => {
+    try {
+      newTab.location.replace(url);
+    } catch (error) {
+      newTab.location.href = url;
     }
-  }, DELAY);
+  });
 }
-</script>
 
-<script src="https://get.geojs.io/v1/ip/country.js?callback=geoip"></script>
+
+/* ======================================
+   TOMBOL SPONSOR
+====================================== */
+
+document.getElementById("sponsorButton")
+.addEventListener("click", function() {
+  openDirectLink();
+});
+
+
+/* ======================================
+   POPUNDER DIMUAT DI HALAMAN UTAMA
+====================================== */
+
+function loadPopunderOnMainPage() {
+
+  if (popunderLoaded) return;
+
+  popunderLoaded = true;
+
+  const script = document.createElement("script");
+
+  script.dataset.zone = POPUNDER_ZONE;
+  script.src = POPUNDER_SCRIPT;
+  script.async = true;
+
+  document.body.appendChild(script);
+}
+
+// Jalankan ketika halaman utama dibuka.
+loadPopunderOnMainPage();
+
+
+/* ======================================
+   GALERI VIDEO
+====================================== */
+
+const videoGrid = document.getElementById("videoGrid");
+
+function renderVideos(keyword = "") {
+
+  const filtered = videos.filter(video =>
+    video.title.toLowerCase().includes(
+      keyword.toLowerCase()
+    )
+  );
+
+  videoGrid.innerHTML = "";
+
+  if (!filtered.length) {
+    videoGrid.innerHTML =
+      '<div class="empty">Video tidak ditemukan.</div>';
+
+    return;
+  }
+
+  filtered.forEach(video => {
+
+    const card = document.createElement("div");
+    card.className = "video-card";
+
+    const thumbnail = document.createElement("div");
+    thumbnail.className = "thumbnail";
+
+    if (video.thumb) {
+      thumbnail.style.backgroundImage =
+        `url("${video.thumb}")`;
+    }
+
+    const play = document.createElement("div");
+    play.className = "play-icon";
+    play.textContent = "▶";
+
+    thumbnail.appendChild(play);
+
+    const info = document.createElement("div");
+    info.className = "video-info";
+
+    const title = document.createElement("h3");
+    title.textContent = video.title;
+
+    const label = document.createElement("span");
+    label.textContent = "▶ TONTON SEKARANG";
+
+    info.appendChild(title);
+    info.appendChild(label);
+
+    card.appendChild(thumbnail);
+    card.appendChild(info);
+
+    card.addEventListener("click", function() {
+
+      // Direct Link hanya saat kartu diklik.
+      openDirectLink();
+
+      // Buka video pada halaman pemutar.
+      openPlayer(video.id);
+
+    });
+
+    videoGrid.appendChild(card);
+
+  });
+}
+
+renderVideos();
+
+
+/* ======================================
+   PENCARIAN
+====================================== */
+
+document.getElementById("searchInput")
+.addEventListener("input", function(event) {
+
+  renderVideos(event.target.value);
+
+});
+
+
+/* ======================================
+   HALAMAN PEMUTAR
+====================================== */
+
+const galleryPage =
+  document.getElementById("galleryPage");
+
+const playerPage =
+  document.getElementById("playerPage");
+
+const videoPlayer =
+  document.getElementById("videoPlayer");
+
+const playerTitle =
+  document.getElementById("playerTitle");
+
+
+function openPlayer(id) {
+
+  const video = videos.find(
+    item => item.id === Number(id)
+  );
+
+  if (!video) return;
+
+  if (
+    !video.src ||
+    video.src.startsWith("VIDEO_URL_")
+  ) {
+    alert(
+      "Link video belum diisi. Masukkan URL MP4 pada data video."
+    );
+
+    return;
+  }
+
+  galleryPage.style.display = "none";
+  playerPage.style.display = "block";
+
+  playerTitle.textContent = video.title;
+
+  videoPlayer.pause();
+  videoPlayer.src = video.src;
+  videoPlayer.load();
+
+  // Tidak ada pemanggilan Popunder di sini.
+  // Popunder sudah dimuat dari halaman utama.
+
+  history.pushState(
+    {
+      page: "player",
+      videoId: video.id
+    },
+    "",
+    "#video-" + video.id
+  );
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+}
+
+
+/* ======================================
+   KEMBALI KE GALERI
+====================================== */
+
+function showGallery() {
+
+  videoPlayer.pause();
+
+  videoPlayer.removeAttribute("src");
+  videoPlayer.load();
+
+  playerPage.style.display = "none";
+  galleryPage.style.display = "block";
+
+  history.pushState(
+    { page: "gallery" },
+    "",
+    window.location.pathname
+  );
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+}
+
+document.getElementById("backButton")
+.addEventListener("click", showGallery);
+
+
+/* ======================================
+   NAVIGASI BROWSER
+====================================== */
+
+window.addEventListener("popstate", function() {
+
+  const match = window.location.hash.match(
+    /^#video-(\d+)$/
+  );
+
+  if (match) {
+
+    const video = videos.find(
+      item => item.id === Number(match[1])
+    );
+
+    if (video) {
+      playerPage.style.display = "block";
+      galleryPage.style.display = "none";
+      playerTitle.textContent = video.title;
+
+      if (
+        video.src &&
+        !video.src.startsWith("VIDEO_URL_")
+      ) {
+        videoPlayer.src = video.src;
+        videoPlayer.load();
+      }
+    }
+
+  } else {
+
+    videoPlayer.pause();
+    videoPlayer.removeAttribute("src");
+    videoPlayer.load();
+
+    playerPage.style.display = "none";
+    galleryPage.style.display = "block";
+
+  }
+
+});
+
+
+/* ======================================
+   CEK URL VIDEO SAAT PERTAMA DIBUKA
+====================================== */
+
+(function checkInitialPlayer() {
+
+  const match = window.location.hash.match(
+    /^#video-(\d+)$/
+  );
+
+  if (!match) return;
+
+  const video = videos.find(
+    item => item.id === Number(match[1])
+  );
+
+  if (!video) return;
+
+  if (
+    !video.src ||
+    video.src.startsWith("VIDEO_URL_")
+  ) {
+    return;
+  }
+
+  galleryPage.style.display = "none";
+  playerPage.style.display = "block";
+
+  playerTitle.textContent = video.title;
+
+  videoPlayer.src = video.src;
+  videoPlayer.load();
+
+})();
+
+</script>
 
 </body>
 </html>
